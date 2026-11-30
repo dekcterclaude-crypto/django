@@ -1,19 +1,27 @@
 {% load static %}
 {% include 'layouts/header.html' %}
 <link rel="stylesheet" href="{% static 'css/main.css' %}">
-<main class="blog-section">
-    <h1 class="blog-heading">Наш блог</h1>
-
-    <ul class="blog-list">
+<main class="book-section">
+    <h1 class="book-heading">Наши книги</h1>
+      <form method="GET" action="{% url 'search' %}" class="book-search-form">
+        <input 
+            type="text" 
+            name="q" 
+            class="book-search-input" 
+            placeholder="Поиск по книге..." 
+        >
+        <button type="submit" class="book-search-btn">Найти</button>
+    </form>
+    <ul class="book-list">
         {% for i in blog %}
-        <li class="blog-item">
-            <h2 class="blog-title">{{ i.title }}</h2>
+        <li class="book-item">
+            <h2 class="book-title">{{ i.title }}</h2>
             {% if i.created_at %}
-            <p class="blog-date">{{ i.created_at }}</p>
+            <p class="book-date">{{ i.created_at }}</p>
             {% else %}
-             <p class="blog-date">Дата загрузки неизвестна</p>
+             <p class="book-date">Дата загрузки неизвестна</p>
             {% endif %}
-            <a href="/blog_list/{{ i.id }}/" class="blog-btn">Подробнее</a>
+            <a href="/book_list/{{ i.id }}/" class="book-btn">Подробнее</a>
         </li>
         {% endfor %}
     </ul>
