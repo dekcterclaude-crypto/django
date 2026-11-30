@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'electronica',
     'user',
     'captcha'
+     'parser_app',
 ]
 
 MIDDLEWARE = [

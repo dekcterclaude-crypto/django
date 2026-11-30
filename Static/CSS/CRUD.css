@@ -72,12 +72,12 @@
     color: #eeeeee;
 }
 
-/* Список товаров */
-.todo-list {
+/* Список туров */
+.tour-list {
     list-style: none;
 }
 
-.todo-item {
+.tour-item {
     background-color: #181818;
     border: 1px solid #3d1717;
     border-radius: 10px;
@@ -87,30 +87,30 @@
     transition: all 0.2s ease;
 }
 
-.todo-item:hover {
+.tour-item:hover {
     border-color: #8b0000;
     box-shadow: 0 4px 14px rgba(139, 0, 0, 0.25);
 }
 
-.todo-content h2 {
+.tour-content h2 {
     font-size: 20px;
     color: #eeeeee;
     margin-bottom: 10px;
 }
 
-.todo-description {
+.tour-description {
     color: #cccccc;
     margin-bottom: 10px;
     font-size: 15px;
 }
 
-.todo-description.empty {
+.tour-description.empty {
     color: #777777;
     font-style: italic;
 }
 
-/* Статус товара */
-.todo-status {
+/* Статус тура */
+.tour-status {
     display: inline-block;
     background-color: #3d1111;
     color: #ff7777;
@@ -121,18 +121,18 @@
 }
 
 /* Даты */
-.todo-dates {
+.tour-dates {
     font-size: 13px;
     color: #999999;
     margin-bottom: 15px;
 }
 
-.todo-dates p {
+.tour-dates p {
     margin-bottom: 3px;
 }
 
 /* Действия */
-.todo-actions {
+.tour-actions {
     display: flex;
     gap: 10px;
     padding-top: 12px;
@@ -154,11 +154,11 @@
     color: #eeeeee;
 }
 
-.todo-form .form-fields p {
+.tour-form .form-fields p {
     margin-bottom: 18px;
 }
 
-.todo-form label {
+.tour-form label {
     display: block;
     font-weight: 600;
     margin-bottom: 6px;
@@ -167,12 +167,12 @@
 }
 
 /* Поля ввода */
-.todo-form input[type="text"],
-.todo-form input[type="email"],
-.todo-form input[type="password"],
-.todo-form input[type="number"],
-.todo-form textarea,
-.todo-form select {
+.tour-form input[type="text"],
+.tour-form input[type="email"],
+.tour-form input[type="password"],
+.tour-form input[type="number"],
+.tour-form textarea,
+.tour-form select {
     width: 100%;
     padding: 10px 12px;
     background-color: #252525;
@@ -184,15 +184,15 @@
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.todo-form input:focus,
-.todo-form textarea:focus,
-.todo-form select:focus {
+.tour-form input:focus,
+.tour-form textarea:focus,
+.tour-form select:focus {
     outline: none;
     border-color: #a00000;
     box-shadow: 0 0 0 3px rgba(160, 0, 0, 0.2);
 }
 
-.todo-form textarea {
+.tour-form textarea {
     min-height: 100px;
     resize: vertical;
 }
@@ -211,11 +211,11 @@
         gap: 12px;
     }
 
-    .todo-actions {
+    .tour-actions {
         flex-direction: column;
     }
 
-    .todo-actions .btn {
+    .tour-actions .btn {
         text-align: center;
     }
 
@@ -226,4 +226,41 @@
     .form-actions {
         text-align: center;
     }
+}
+
+/* Пагинация */
+.pagination {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 25px;
+}
+
+.page-link {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.page-link:hover {
+    background: #f0f0f0;
+}
+
+.page-link.active {
+    background: #333;
+    color: #fff;
+    border-color: #333;
+    cursor: default;
+}
+
+.page-link.disabled {
+    color: #aaa;
+    border-color: #eee;
+    cursor: not-allowed;
 }

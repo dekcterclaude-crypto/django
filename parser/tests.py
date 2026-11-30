@@ -1,3 +1,7 @@
-from django.test import TestCase
+from django.urls import path
+from . import views
 
-# Create your tests here.
+urlpatterns = [
+    path('read_book_list/', views.ReadListView.as_view(), name='read'),
+    path('form_parser/', views.ReadFormView.as_view(), name='form_read'),
+]

@@ -1,5 +1,5 @@
 /* Основная страница */
-.blog-detail {
+.book-detail {
     flex: 1;
     padding: 30px 15px;
     display: flex;
@@ -9,7 +9,7 @@
 }
 
 /* Карточка статьи */
-.blog-card {
+.book-card {
     background: #292929;
     max-width: 550px;
     width: 100%;
@@ -24,15 +24,16 @@
 }
 
 /* Заголовок статьи */
-.blog-detail-title {
+.book-detail-title {
     font-size: 26px;
     color: #b52b3b;
     line-height: 1.4;
     margin: 0;
+    text-shadow: 1px 1px 2px rgba(0, 170, 255, 0.15);
 }
 
 /* Дата */
-.blog-detail-date {
+.book-detail-date {
     font-size: 13px;
     color: #a5a5a5;
     font-style: italic;
@@ -42,7 +43,7 @@
 }
 
 /* Изображение */
-.blog-detail-image {
+.book-detail-image {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -52,7 +53,7 @@
     border: 1px solid #493034;
 }
 
-.blog-detail-image img {
+.book-detail-image img {
     max-width: 100%;
     max-height: 350px;
     height: auto;
@@ -61,12 +62,12 @@
     transition: transform 0.3s ease;
 }
 
-.blog-detail-image img:hover {
+.book-detail-image img:hover {
     transform: scale(1.01);
 }
 
 /* Текст статьи */
-.blog-detail-text {
+.book-detail-text {
     font-size: 14px;
     line-height: 1.8;
     color: #e0e0e0;
@@ -77,7 +78,7 @@
 }
 
 /* Кнопка «Назад» */
-.blog-back-btn {
+.book-back-btn {
     display: inline-block;
     align-self: flex-start;
     margin-top: 5px;
@@ -92,43 +93,57 @@
     transition: all 0.25s ease;
 }
 
-.blog-back-btn:hover {
+.book-back-btn:hover {
     background: linear-gradient(135deg, #922635, #bd3547);
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(160, 35, 52, 0.25);
 }
 
-.blog-back-btn:active {
+.book-back-btn:active {
     transform: translateY(0);
 }
 
 /* Мобильная версия */
 @media (max-width: 768px) {
-    .blog-detail {
+    .book-detail {
         padding: 20px 12px;
     }
 
-    .blog-card {
+    .book-card {
         padding: 20px 16px;
         gap: 12px;
     }
 
-    .blog-detail-title {
+    .book-detail-title {
         font-size: 23px;
     }
 
-    .blog-detail-text {
+    .book-detail-text {
         font-size: 13px;
         text-align: left;
     }
 
-    .blog-detail-image img {
+    .book-detail-image img {
         max-height: 280px;
     }
 
-    .blog-back-btn {
+    .book-back-btn {
         width: 100%;
         box-sizing: border-box;
         text-align: center;
     }
+}
+
+.book-detail-meta {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.book-detail-views {
+    color: #666;
+    font-size: 15px;
+    margin: 0;
 }

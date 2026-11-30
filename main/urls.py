@@ -27,6 +27,7 @@ urlpatterns = [
     path('', include('electronica.urls')),
     path('', include('user.urls')),
     path('', include('captcha.urls')),
+    path('', include('parser_app.urls')),
 
 ]
 

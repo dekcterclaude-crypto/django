@@ -1,0 +1,13 @@
+{% load static %}
+{% include 'layouts/header.html' %}
+
+<h1>Спарсенные книги</h1>
+
+{% for i in rezka %}
+
+<p>{{ i.title }}</p>
+<img src="{{ i.image }}" alt="{{ i.title }}" width="300" height="300">
+
+{% endfor %}
+
+{% include 'layouts/footer.html' %}

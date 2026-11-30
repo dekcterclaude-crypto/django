@@ -1,24 +1,25 @@
 {% load static %}
 {% include 'layouts/header.html' %}
 <link rel="stylesheet" href="{% static 'css/detail.css' %}">
-<main class="blog-detail">
-    <article class="blog-card">
+<main class="book-detail">
+    <article class="book-card">
 
-        <h1 class="blog-detail-title">{{ blog_id.title }}</h1>
+        <h1 class="book-detail-title">{{ book_id.title }}</h1>
         
         {% if blog_id.created_at %}
-            <p class="blog-detail-date">📅 {{ blog_id.created_at }}</p>
+            <p class="book-detail-date">📅 {{ book_id.created_at }}</p>
         {% else %}
-            <p class="blog-detail-date">📅 Дата загрузки неизвестна</p>
+            <p class="book-detail-date">📅 Дата загрузки неизвестна</p>
         {% endif %}
+        <p class="book-detail-views">👁 {{ blog_id.views }} просмотров</p>
 
-        <div class="blog-detail-image">
-            <img src="{{ blog_id.image.url }}" alt="{{ blog_id.title }}" width="300" height="200">
+        <div class="book-detail-image">
+            <img src="{{ book_id.image.url }}" alt="{{ book_id.title }}" width="300" height="200">
         </div>
 
-        <p class="blog-detail-text">{{ blog_id.description }}</p>
+        <p class="book-detail-text">{{ book_id.description }}</p>
 
-        <a href="/" class="blog-back-btn">← Назад к списку</a>
+        <a href="/" class="book-back-btn">← Назад к списку</a>
 
     </article>
 </main>
