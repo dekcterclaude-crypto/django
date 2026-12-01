@@ -42,8 +42,8 @@ INSTALLED_APPS = [
     'tour',
     'electronica',
     'user',
-    'captcha'
-     'parser_app',
+    'captcha',
+    'parser',
 ]
 
 MIDDLEWARE = [

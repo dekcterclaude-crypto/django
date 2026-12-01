@@ -1,4 +1,4 @@
-"""
+﻿"""
 URL configuration for main project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
@@ -27,9 +27,10 @@ urlpatterns = [
     path('', include('electronica.urls')),
     path('', include('user.urls')),
     path('', include('captcha.urls')),
-    path('', include('parser_app.urls')),
+    path('', include('parser.urls')),
 
 ]
 
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
+

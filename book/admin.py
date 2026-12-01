@@ -1,6 +1,7 @@
-from django.contrib import admin
+﻿from django.contrib import admin
 from . import models
 
-@admin.site.register(models.Book)
 class BookAdmin(admin.ModelAdmin):
-    exclude = ('views')
+    exclude = ('views',)
+
+admin.site.register(models.Book, BookAdmin)
